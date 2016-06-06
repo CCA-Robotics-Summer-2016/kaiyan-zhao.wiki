@@ -3,20 +3,20 @@
 [https://www.youtube.com/watch?v=tcYu4bg54oY](https://www.youtube.com/watch?v=tcYu4bg54oY)
 
 ## 【Progress】- /Add LDR and make the robot a light seeking robot/
-▪ Only one motor spins
-* 
+*  Only one motor spins
+
      √ checked the motor...
      √ checked the battery...
      √ checked the breadboard connection...
      √ checking the code, and found one of the motor was not included in.
 
-▪ The wheels are shaking instead of turning
-* 
+*  The wheels are shaking instead of turning
+
      √ checked code...
      √ change to a different light source, and cover one LDR by hand.
 
-▪ Test Ultrasonic Distance Measuring Sensor
-* 
+*  Test Ultrasonic Distance Measuring Sensor
+
      - I watched youtube video ([Arduino Tutorial #6 - HC-SR04 Ultrasonic sensor](https://www.youtube.com/watch?v=PG2VhpkPqoA)), and it worked properly.
 
 ## 【Readings】
