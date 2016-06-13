@@ -23,3 +23,12 @@
 ▪ All the readings explained very well at what does what, but how do you choose when to use what? How do you know the thing you want to measure is beyond the range of the sensor? Do you have to try each every time?
 ▪ Are these the smallest sensor? Are there other shape?
 
+
+
+# H.W June 13
+I add the LDR light sensor to the Arduino this week.
+The problem I am having is  when I upload the code to the Arduino, it tells me to verify the code. It seems that somethings was not declare. I move the function to the top but it still not working.
+I retyped command and double check everything, but still couldn't find what is wrong.
+`  distance = measureDistance();
+`
+`    goForward(100);`
