@@ -1,4 +1,4 @@
-Originally, for Final, I want to make a parrot robot that mimic what an actual parrot do. It will record human voice and alter the voice to a different pitch and play the records. It will starts to record when the pressure sensor senses pressure and it can save up to 5 voices and play the voice randomly.
+Originally, for final, I want to make a parrot robot that mimic what an actual parrot do. It will record human voice and alter the voice to a different pitch and play the records. It will starts to record when the pressure sensor senses pressure and it can save up to 5 voices and play the voice randomly.
 But I realize I couldn't done all these within the short amount of the time left, so I change my mind and going to make a robot that applies what I learned from this class.
 
 Now, I want to make a robot that avoids obstacles and senses the light and indicates light condition by ranking different light level and show which in form of blinking different numbers of LED light. 
