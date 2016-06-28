@@ -15,15 +15,15 @@ As I was working on the robot, there are few problems happened:
 
 -I add the LED and LDR to the breadboard and the the code for them. But since I didn't have the wires welded together, I couldn't see the results. So I open the serial monitor to check if the LDR is receiving data. It does. Then I go ahead to change the light source to measure the lightest light condition and darkest condition and rank them into 5 level. But I have to wait after I put the connection together to see if this function works or not.
 
--Back to the problem that my wheels doesn't go strong enough to get the robot run, I change the enable pins to 5v, and connect the 9v battery separately. It finally goes a little bit, but still not very satisfy. Here is a video clip of it.【】
+-Back to the problem that my wheels doesn't go strong enough to get the robot run, I change the enable pins to 5v, and connect the 9v battery separately. It finally goes a little bit, but still not very satisfy. Here is a video clip of it.【[Link 1](https://www.youtube.com/watch?v=r5KDPdY0Xbk)】
 
--Today morning, I go to the lab and ask lab monitor for a new battery since I doubt my 9v battery doesn't have much power left. And here is a video clip of what's changed.【】Obviously, there output is too much, the robot runs too fast, so I change it back to 3/5 power.
+-Today morning, I go to the lab and ask lab monitor for a new battery since I doubt my 9v battery doesn't have much power left. And here is a video clip of what's changed.【[Link 2](https://www.youtube.com/watch?v=n-OpVSBNLQg)】Obviously, there output is too much, the robot runs too fast, so I change it back to 3/5 power.
 
 -I also found that the Ultrasonic distance measuring sensor can not see small object like table leg, or my leg. So I increase the detected angle from 5 angle to 7 angle.  Three left and three right and one front. I feel it does increase the sensitivity and performs better.
 
 
-Final code → 【】
-Final perform video → 【】
+Final code → 【[Link 3](https://github.com/CCA-Robotics-Summer-2016/kaiyan-zhao/blob/master/Arduino_Final_Robot_Jun_27.ino)】.
+Final perform video → 【[Link 4](https://www.youtube.com/watch?v=FTKGVndOiKc)】.
 
 
 
