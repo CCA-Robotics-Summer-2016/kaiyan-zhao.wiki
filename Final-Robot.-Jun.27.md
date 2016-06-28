@@ -13,7 +13,17 @@ As I was working on the robot, there are few problems happened:
 
 -Since I couldn't get the robot to run, I observe the wheels for a while to see anything unusual. When there are obstacles on the right, the left wheel runs; when there are obstacles on the left, the right wheel runs. When I set the robot to go straight, I discover that the two wheels are running toward the opposite direction. So I switch the positive and negative pins in the left wheel, and nothing else went wrong.
 
--
+-I add the LED and LDR to the breadboard and the the code for them. But since I didn't have the wires welded together, I couldn't see the results. So I open the serial monitor to check if the LDR is receiving data. It does. Then I go ahead to change the light source to measure the lightest light condition and darkest condition and rank them into 5 level. But I have to wait after I put the connection together to see if this function works or not.
+
+-Back to the problem that my wheels doesn't go strong enough to get the robot run, I change the enable pins to 5v, and connect the 9v battery separately. It finally goes a little bit, but still not very satisfy. Here is a video clip of it.【】
+
+-Today morning, I go to the lab and ask lab monitor for a new battery since I doubt my 9v battery doesn't have much power left. And here is a video clip of what's changed.【】Obviously, there output is too much, the robot runs too fast, so I change it back to 3/5 power.
+
+-I also found that the Ultrasonic distance measuring sensor can not see small object like table leg, or my leg. So I increase the detected angle from 5 angle to 7 angle.  Three left and three right and one front. I feel it does increase the sensitivity and performs better.
+
+
+Final code → 【】
+Final perform video → 【】
 
 
 
